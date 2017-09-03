@@ -1,0 +1,1 @@
+Crypto is an online encryption and decryption site that you can used to encrypt your message. In encryption you will be provided with a key without that key you can't decript the message that you encrypted.
